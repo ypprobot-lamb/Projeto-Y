@@ -1,2 +1,3 @@
-# Projeto Y
-Aprendendo Git e GitHub
+# Project Y
+Aprendendo Git e GitHub e como codar de forma segura e organizada
+
